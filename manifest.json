@@ -1,0 +1,25 @@
+{
+  "name": "狗子撸铁",
+  "short_name": "狗子撸铁",
+  "description": "Apple 风格健身记录、全身肌肉恢复热力图、59 动作视频讲解与智能健身菜谱",
+  "start_url": "/gouzi-lutie-web/",
+  "scope": "/gouzi-lutie-web/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/gouzi-lutie-web/apple-touch-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/gouzi-lutie-web/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
