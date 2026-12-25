@@ -1,13 +1,13 @@
 {
   "name": "狗子撸铁",
   "short_name": "狗子撸铁",
-  "description": "Apple 风格健身记录、全身肌肉恢复热力图、59 动作视频讲解与智能健身菜谱",
+  "description": "狗子撸铁 · Training Archive 复古训练小票风格，支持 3D 动态动作演示、全身肌肉恢复地图与智能饮食方案",
   "start_url": "/gouzi-lutie-web/",
   "scope": "/gouzi-lutie-web/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#ECEAE4",
+  "theme_color": "#ECEAE4",
   "lang": "zh-CN",
   "icons": [
     {
