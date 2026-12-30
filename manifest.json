@@ -1,13 +1,13 @@
 {
   "name": "狗子撸铁",
   "short_name": "狗子撸铁",
-  "description": "狗子撸铁 · Training Archive 复古训练小票风格，支持 3D 动态动作演示、全身肌肉恢复地图与智能饮食方案",
+  "description": "狗子撸铁 · Pro 深色与复古训练小票双旗舰，支持 3D 动态动作演示、全身肌肉恢复地图、身体蜕变追踪与智能饮食方案",
   "start_url": "/gouzi-lutie-web/",
   "scope": "/gouzi-lutie-web/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ECEAE4",
-  "theme_color": "#ECEAE4",
+  "background_color": "#090B0E",
+  "theme_color": "#090B0E",
   "lang": "zh-CN",
   "icons": [
     {
